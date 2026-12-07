@@ -1,4 +1,4 @@
-const CACHE_NAME = 'reading-note-pwa-20261130-gemini-semantic-search-v244';
+const CACHE_NAME = 'reading-note-pwa-20261207-chapter-summary-ai-v245';
 const APP_SHELL = [
   './',
   './index.html',
