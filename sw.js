@@ -1,4 +1,4 @@
-const CACHE_NAME = 'reading-note-pwa-20261207-chapter-summary-ai-v245';
+const CACHE_NAME = 'reading-note-pwa-20261207-chapter-summary-auto-save-v248';
 const APP_SHELL = [
   './',
   './index.html',
